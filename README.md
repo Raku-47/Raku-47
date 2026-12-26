@@ -1,4 +1,4 @@
-Hi..I am Rakibul Haque🙋‍♂️
+#Rakibul Haque
 
 Developer | Researcher | Technology Enthusiast
 
