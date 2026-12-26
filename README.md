@@ -1,4 +1,4 @@
-#Rakibul Haque
+Rakibul Haque
 
 Developer | Researcher | Technology Enthusiast
 
